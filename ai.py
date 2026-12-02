@@ -19,7 +19,8 @@ client = genai.Client(api_key=API_KEY)
 
 MODEL = "gemini-3.5-flash-lite"
 
-
+FISH_API_KEY=sk-fish-zD41MLdxTrEUdCiO7iE0F-h0nyvEWKeuP1mAcom5Jw0
+FISH_VOICE_ID=ca7df6db1c1c44a5bb45bd4818cc8ee7
 
 def ask_wheatley(message):
 
