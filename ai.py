@@ -1,13 +1,14 @@
 import os
 import time
 
-from dotenv import load_dotenv
-from google import genai
-from google.genai import types
+import os
 
-from personality import WHEATLEY_PERSONALITY
-
-load_dotenv()
+if os.path.exists(".env"):
+    with open(".env", "r") as file:
+        for line in file:
+            if "=" in line and not line.strip().startswith("#"):
+                key, value = line.strip().split("=", 1)
+                os.environ[key] = value
 
 API_KEY = os.getenv("GEMINI_API_KEY")
 
